@@ -13,9 +13,36 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Health-Screening Programme Live on beam.on",
+    icon: "🩺",
+    duration: "2026.10 - Present",
+    description: "Took a national employee health-screening programme from a new app to production in startup mode, with AI personas as the interface for participants, reception staff and coordinators.",
+    technologies: ["Product Delivery", "AI Personas", "Workflow Engines", "Incident Response", "Customer Collaboration", "Redis", "Matrix"],
+    keyAchievements: [
+      "Readiness review with none of 17 requirements done on 15 Oct; live on 20 Nov, first exam day on 23 Nov",
+      "877 participants self-registered across 48 sites in two weeks, on a 576-org client tree covering about 20,000 employees",
+      "Reception persona reads ID-card and blood-pressure-monitor photos and records each arrival behind one confirmation (tap, typed, voice or on a call)",
+      "Ran production on the development host to make the date: throttled agent test runs, quiet-window restarts, exam-morning change freeze",
+      "All 10 user reports of the first exam day resolved the same day; interim programme coordinator with the client",
+    ]
+  },
+  {
+    title: "AI Watch Loop - Personas Monitored and Fixed by AI",
+    icon: "👁️",
+    duration: "2026.11 - Present",
+    description: "AI sessions watch the live conversations between users and the AI personas and turn every misunderstanding or bug into a fix that ships the same day.",
+    technologies: ["AI Ops", "Agent Orchestration", "Human-in-the-Loop", "Observability", "Product Feedback Loops"],
+    keyAchievements: [
+      "A coordinator session starts one watcher session per exam room every exam morning, with ID-redacting read tools",
+      "Finding → issue → PR → review → merge → live in a quiet window; merges and restarts need human approval",
+      "95 issues and PRs in five exam days, 62 merged fixes, median 42 minutes from PR opened to merged",
+      "Examples: photos of two people paired into one arrival fixed in ~50 minutes; an ignored typed vital sign fixed in ~16",
+    ]
+  },
+  {
     title: "BeamBot - Agentic AI Assistant on the Platform",
     icon: "🤖",
-    duration: "2026.06 - 2026.10",
+    duration: "2026.06 - Present",
     description: "Designed and shipped an AI agent that lives inside the platform's messaging layer and acts on user data through permission-bound tools.",
     technologies: ["AI Engineering", "Agentic Systems", "MCP", "MQTT", "Prompt Engineering", "Access Control", "NestJS"],
     keyAchievements: [
@@ -24,12 +51,13 @@ const projects: Project[] = [
       "Built AdminAI: admin functions driven through chat, plus agent-generated custom widgets",
       "Added _ai metadata to data model schemas and agent/tool input-output validation",
       "App-owned personas (workflow, survey, booking setup), file attachments with sealed keys, and e2e tests for the personas",
+      "Personas in voice and video calls: Hungarian speech recognition at 5.86% WER, call join cut from 6.5 s to 2.2 s",
     ]
   },
   {
     title: "AI Ops - Autonomous Engineering Routines",
     icon: "🔁",
-    duration: "2026.05 - 2026.10",
+    duration: "2026.05 - Present",
     description: "Turned AI-assisted development into an operating model: agents run scheduled engineering routines, open pull requests, and merge them behind validation gates.",
     technologies: ["AI Ops", "Agent Orchestration", "CI/CD", "Playwright", "Spec-Driven Development", "Developer Experience"],
     keyAchievements: [
@@ -37,7 +65,8 @@ const projects: Project[] = [
       "Spec-first PRD process and agent skills, including Playwright browser testing to close the loop",
       "Cross-server agent communication, sub-agent parallelization, and auto-merge of agent PRs",
       "Validation pipeline runtime reduced from 40 to 10 minutes; a multi-persona agent team reviews PRs from different angles",
-      "Notion retired for GitHub Issues: 1,073 PRs merged and 459 issues closed in the following 31 days",
+      "Notion retired for GitHub Issues: 2,026 PRs merged from my account in the following 80 days",
+      "Nine review agents and a verifier reviewed a 1,531-file merge when the CI review lane could not; every routine runs from host crontabs with a cost ledger",
       "Nine of fifteen core concepts reached their final form in nine months, against six in the previous four years",
     ]
   },

@@ -54,6 +54,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'AI Ops Routines', level: 'Expert' },
       { name: 'Prompt Engineering', level: 'Advanced' },
       { name: 'Spec-Driven Development', level: 'Expert' },
+      { name: 'AI Personas (chat, voice, vision)', level: 'Expert' },
     ],
   },
   {

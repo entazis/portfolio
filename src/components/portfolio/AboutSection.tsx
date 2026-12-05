@@ -43,8 +43,8 @@ const AboutSection: React.FC = () => {
             </div>
             <div className="mt-8 grid grid-cols-2 gap-4">
               <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">15+</div>
-                <div className="text-sm text-muted-foreground">Repositories Consolidated</div>
+                <div className="text-3xl font-bold text-primary mb-1">36 days</div>
+                <div className="text-sm text-muted-foreground">Readiness Review to Production</div>
               </div>
               <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
                 <div className="text-3xl font-bold text-primary mb-1">5x</div>
@@ -55,8 +55,8 @@ const AboutSection: React.FC = () => {
                 <div className="text-sm text-muted-foreground">Test Suite Growth in 9 Months</div>
               </div>
               <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">1,073</div>
-                <div className="text-sm text-muted-foreground">PRs Merged in 31 Days</div>
+                <div className="text-3xl font-bold text-primary mb-1">2,026</div>
+                <div className="text-sm text-muted-foreground">PRs Merged in 80 Days</div>
               </div>
             </div>
           </div>
@@ -68,7 +68,9 @@ const AboutSection: React.FC = () => {
                 Budapest University of Technology and Economics, specializing in Computer-based Systems with a focus on Smart City technologies.
                 At BeamLive I finalized the v3 platform, shipped BeamBot (an agentic AI assistant living inside the product),
                 integrated the Matrix protocol, built a workflow engine with booking on top of it, and consolidated 15+ repositories
-                into a unified monorepo (preserving 6,674+ commits).
+                into a unified monorepo (preserving 6,674+ commits). In November 2026 we put a national employee health-screening
+                programme live on the platform in startup mode, with AI personas as its front desk and AI sessions that watch those
+                conversations and ship fixes the same day.
                 My career has evolved from Data Scientist to Tech Lead, always fueled by a desire to solve complex problems and build
                 maintainable, scalable systems.
               </p>
@@ -81,7 +83,7 @@ const AboutSection: React.FC = () => {
                 <strong className="text-foreground">leading distributed teams</strong>. Currently managing a team of 5 engineers
                 across multiple time zones while running an AI Ops layer: autonomous routines for regression testing, code quality,
                 security fixes, and documentation, with agent pull requests auto-merged behind validation gates; since planning moved
-                from Notion into GitHub Issues, 1,073 pull requests were merged into the core monorepo in 31 days.
+                from Notion into GitHub Issues, 2,026 pull requests were merged from my account in 80 days.
                 My experience spans from nano-service architectures, database replication, and sharding to MCP tools over MQTT,
                 runtime schema injection, and end-to-end encrypted messaging on Matrix. I'm passionate about{' '}
                 <strong className="text-foreground">mentoring engineers</strong> and making teams faster through better constraints and tooling.

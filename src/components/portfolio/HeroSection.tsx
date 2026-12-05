@@ -60,7 +60,8 @@ const HeroSection: React.FC = () => {
           >
             8+ years of experience in fast-paced environments, building scalable platforms and leading distributed teams.
             I work AI-native: I design agentic AI systems and run engineering with autonomous AI routines that test, fix,
-            and ship behind validation gates. Passionate about elegant solutions and mentoring engineers.
+            and ship behind validation gates. Lately: shipping AI personas to real users and letting AI sessions watch them and fix
+            what goes wrong the same day. Passionate about elegant solutions and mentoring engineers.
           </p>
           <div 
             className="space-x-4 animate-fade-in-up"
