@@ -14,9 +14,9 @@ const AboutSection: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="section-title">About Me</h2>
         <p className="section-subtitle">
-          My journey in tech, driven by curiosity and a passion for impact.
+          Tech lead. AI agents on the team. Real users in production.
         </p>
-        <div className="grid md:grid-cols-2 gap-12 items-start">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in-up relative" style={{ animationDelay: '0.2s' }}>
             <div className="relative">
               <OptimizedImage
@@ -39,24 +39,6 @@ const AboutSection: React.FC = () => {
               <div className="absolute -top-4 -right-4 bg-primary text-primary-foreground px-4 py-2 rounded-lg shadow-lg">
                 <div className="text-2xl font-bold">8+</div>
                 <div className="text-xs">Years Experience</div>
-              </div>
-            </div>
-            <div className="mt-8 grid grid-cols-2 gap-4">
-              <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">36 days</div>
-                <div className="text-sm text-muted-foreground">Readiness Review to Production</div>
-              </div>
-              <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">5x</div>
-                <div className="text-sm text-muted-foreground">Productivity Gains</div>
-              </div>
-              <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">11×</div>
-                <div className="text-sm text-muted-foreground">Test Suite Growth in 9 Months</div>
-              </div>
-              <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-3xl font-bold text-primary mb-1">2,026</div>
-                <div className="text-sm text-muted-foreground">PRs Merged in 80 Days</div>
               </div>
             </div>
           </div>
@@ -90,6 +72,24 @@ const AboutSection: React.FC = () => {
                 nonviolent communication when a conversation gets hard.
               </p>
             </div>
+          </div>
+        </div>
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+          <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+            <div className="text-3xl font-bold text-primary mb-1">36 days</div>
+            <div className="text-sm text-muted-foreground">Readiness Review to Production</div>
+          </div>
+          <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+            <div className="text-3xl font-bold text-primary mb-1">2,026</div>
+            <div className="text-sm text-muted-foreground">PRs Merged in 80 Days</div>
+          </div>
+          <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+            <div className="text-3xl font-bold text-primary mb-1">11×</div>
+            <div className="text-sm text-muted-foreground">Test Suite Growth in 9 Months</div>
+          </div>
+          <div className="bg-card border border-border rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+            <div className="text-3xl font-bold text-primary mb-1">5×</div>
+            <div className="text-sm text-muted-foreground">Productivity Gains</div>
           </div>
         </div>
       </div>
