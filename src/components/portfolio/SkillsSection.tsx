@@ -16,17 +16,17 @@ const capabilities: Capability[] = [
   {
     icon: '🤖',
     title: 'Agentic AI systems',
-    proof: 'AI personas people use by chat, voice and photo, MCP tools, and AI sessions that fix them the same day.',
+    proof: 'MCP tools over MQTT, permission-bound tool reach, and personas that read photos and take calls.',
   },
   {
     icon: '🚀',
     title: 'Shipping under pressure',
-    proof: 'From readiness review to production in 36 days, with real users from day one.',
+    proof: 'Ran production on the dev server behind explicit guard rails; all 10 first-day user reports fixed the same day.',
   },
   {
     icon: '🤝',
     title: 'Leading people',
-    proof: 'A distributed team of 5, and years of training trainers in nonviolent communication.',
+    proof: 'A distributed team of 5 across time zones, with weekly technical alignment and async stand-ups.',
   },
 ];
 

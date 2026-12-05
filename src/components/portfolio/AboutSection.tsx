@@ -44,23 +44,9 @@ const AboutSection: React.FC = () => {
               <h3 className="text-2xl font-semibold text-primary mb-3">Who I Am</h3>
               <p className="text-muted-foreground leading-relaxed">
                 I'm a tech lead who builds with <strong className="text-foreground">AI agents as teammates</strong>.
-                Last month that meant taking a national health-screening programme from &ldquo;nothing finished&rdquo;
-                to live in <strong className="text-foreground">36 days</strong>, with AI personas at the front desk.
+                Last month that meant putting a national health-screening programme live, with AI personas at the front desk
+                and AI sessions that fix them the same day.
               </p>
-            </div>
-            <div>
-              <h3 className="text-2xl font-semibold text-primary mb-3">What I Do</h3>
-              <ul className="space-y-2 text-muted-foreground leading-relaxed">
-                <li>
-                  <strong className="text-foreground">Agentic systems:</strong> AI personas people talk to by chat, voice and photo.
-                </li>
-                <li>
-                  <strong className="text-foreground">AI Ops:</strong> agents test, fix and ship behind validation gates. 2,026 PRs in 80 days.
-                </li>
-                <li>
-                  <strong className="text-foreground">Team leadership:</strong> a small distributed team, with the trade-offs made explicit.
-                </li>
-              </ul>
             </div>
             <div>
               <h3 className="text-2xl font-semibold text-primary mb-3">Beyond Code</h3>
