@@ -58,10 +58,8 @@ const HeroSection: React.FC = () => {
             className="text-lg text-muted-foreground mb-10 max-w-2xl mx-auto animate-fade-in-up"
             style={{ animationDelay: '0.8s' }}
           >
-            8+ years of experience in fast-paced environments, building scalable platforms and leading distributed teams.
-            I work AI-native: I design agentic AI systems and run engineering with autonomous AI routines that test, fix,
-            and ship behind validation gates. Lately: shipping AI personas to real users and letting AI sessions watch them and fix
-            what goes wrong the same day. Passionate about elegant solutions and mentoring engineers.
+            I build software with <strong className="text-foreground">AI agents as teammates</strong>, and ship AI personas
+            that real people talk to every day.
           </p>
           <div 
             className="space-x-4 animate-fade-in-up"

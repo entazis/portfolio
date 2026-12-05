@@ -12,10 +12,7 @@ const AboutSection: React.FC = () => {
       className="section-padding bg-background"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="section-title">About Me</h2>
-        <p className="section-subtitle">
-          Tech lead. AI agents on the team. Real users in production.
-        </p>
+        <h2 className="section-title mb-12">About Me</h2>
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in-up relative" style={{ animationDelay: '0.2s' }}>
             <div className="relative">
