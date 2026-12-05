@@ -64,40 +64,30 @@ const AboutSection: React.FC = () => {
             <div>
               <h3 className="text-2xl font-semibold text-primary mb-3">Who I Am</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Tech Lead with 8+ years driving technical innovation in high-growth startups. I hold a Master's degree from
-                Budapest University of Technology and Economics, specializing in Computer-based Systems with a focus on Smart City technologies.
-                At BeamLive I finalized the v3 platform, shipped BeamBot (an agentic AI assistant living inside the product),
-                integrated the Matrix protocol, built a workflow engine with booking on top of it, and consolidated 15+ repositories
-                into a unified monorepo (preserving 6,674+ commits). In November 2026 we put a national employee health-screening
-                programme live on the platform in startup mode, with AI personas as its front desk and AI sessions that watch those
-                conversations and ship fixes the same day.
-                My career has evolved from Data Scientist to Tech Lead, always fueled by a desire to solve complex problems and build
-                maintainable, scalable systems.
+                I'm a tech lead who builds with <strong className="text-foreground">AI agents as teammates</strong>.
+                Last month that meant taking a national health-screening programme from &ldquo;nothing finished&rdquo;
+                to live in <strong className="text-foreground">36 days</strong>, with AI personas at the front desk.
               </p>
             </div>
             <div>
-              <h3 className="text-2xl font-semibold text-primary mb-3">My Expertise</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                I specialize in building <strong className="text-foreground">scalable microservices architectures</strong>,{' '}
-                <strong className="text-foreground">agentic AI systems</strong>, and{' '}
-                <strong className="text-foreground">leading distributed teams</strong>. Currently managing a team of 5 engineers
-                across multiple time zones while running an AI Ops layer: autonomous routines for regression testing, code quality,
-                security fixes, and documentation, with agent pull requests auto-merged behind validation gates; since planning moved
-                from Notion into GitHub Issues, 2,026 pull requests were merged from my account in 80 days.
-                My experience spans from nano-service architectures, database replication, and sharding to MCP tools over MQTT,
-                runtime schema injection, and end-to-end encrypted messaging on Matrix. I'm passionate about{' '}
-                <strong className="text-foreground">mentoring engineers</strong> and making teams faster through better constraints and tooling.
-              </p>
+              <h3 className="text-2xl font-semibold text-primary mb-3">What I Do</h3>
+              <ul className="space-y-2 text-muted-foreground leading-relaxed">
+                <li>
+                  <strong className="text-foreground">Agentic systems:</strong> AI personas people talk to by chat, voice and photo.
+                </li>
+                <li>
+                  <strong className="text-foreground">AI Ops:</strong> agents test, fix and ship behind validation gates. 2,026 PRs in 80 days.
+                </li>
+                <li>
+                  <strong className="text-foreground">Team leadership:</strong> a small distributed team, with the trade-offs made explicit.
+                </li>
+              </ul>
             </div>
             <div>
               <h3 className="text-2xl font-semibold text-primary mb-3">Beyond Code</h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm passionate about <strong className="text-foreground">AI and machine learning</strong>, which has come
-                full circle from my early data science work to being an <strong className="text-foreground">AI-native engineer</strong>:
-                AI agents are part of how I design, build, test, and operate software, not a side tool. I treat AI as an amplifier
-                for human judgment rather than a replacement for it. I also have extensive experience in{' '}
-                <strong className="text-foreground">organizational development</strong> through my volunteer work,
-                including serving as CEO of Invisible University and training others in nonviolent communication and leadership.
+                Before code, I trained trainers and ran a volunteer university as its CEO. I still reach for
+                nonviolent communication when a conversation gets hard.
               </p>
             </div>
           </div>
