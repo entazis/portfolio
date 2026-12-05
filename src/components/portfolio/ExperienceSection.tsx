@@ -5,7 +5,9 @@ interface ExperienceItem {
   role: string;
   company: string;
   duration: string;
-  description: string[];
+  summary?: string;
+  description: (string | { lead: string; text: string })[];
+  moreLink?: { href: string; label: string };
   icon: string;
 }
 
@@ -14,20 +16,16 @@ const experiences: ExperienceItem[] = [
     role: 'Tech Lead',
     company: 'BeamLive',
     duration: 'January 2025 - Present',
+    summary: 'Lead backend architecture, AI strategy and delivery for the core platform, with a team of 5.',
     description: [
-      'Tech lead for backend architecture, AI strategy, and delivery quality for BeamLive’s core platform (team of 5).',
-      'Designed and shipped BeamBot, an agentic AI assistant inside the platform: agentic loop, MCP tools over MQTT, conversational memory, permission-bound tool reach, and an AI-driven admin console.',
-      'Built an AI Ops layer of autonomous engineering routines (daily e2e regression, code quality, security auto-fix, docs consistency) with sub-agent parallelization, a multi-persona PR review team, and auto-merge of agent PRs behind validation gates; cut validation runtime from 40 to 10 minutes.',
-      'Finalized platform v3.0 and led v3.1: runtime schema/object-type injection by apps, concurrent schema locking, multi-layer permissions, horizontal scaling of the BDS service, a 10× Redis performance gain, and 2 published SDK npm packages.',
-      'Designed the org identity model (connection as device session, org tree, hierarchical org auth) and a workflow engine (runs, cases, surveys) with booking built on top of it, shipped to a beta customer.',
-      'Integrated the Matrix protocol (custom bridge, Synapse, OIDC auth, E2EE), applied Spaces to the product, and designed the Element widget framework with 3rd-party login.',
-      'Took a national employee health-screening programme from a readiness review with nothing finished to production in 36 days: 877 participants self-registered in the first two weeks on a 576-org client tree (about 20,000 employees); ran production on the development host behind explicit guard rails and coordinated the programme with the client.',
-      'Made AI personas the interface of the service (reception desk reading ID-card and blood-pressure photos, booking, ops desk, voice and video calls) and built an AI watch loop: watcher sessions monitor live persona conversations and ship fixes the same day (62 merged fixes in five exam days, median 42 minutes from PR to merge).',
-      'Retired Notion in favour of GitHub Issues and the repository so agents can read and act on plans; 2,026 PRs were merged from my account in the following 80 days, including agent-authored PRs merged behind validation gates.',
-      'Delivered healthcare interoperability (OpenEHR API, HL7 v2) and cut login/registration latency from 10–20s to 1–2s.',
-      'Consolidated 15+ repositories into a unified monorepo (6,674+ commits) and built dynamic model loading with runtime JSON schema generation.',
-      'Measured from git history: with one to two engineers on the core, the backend grew 4× and the test suite 11× in the first nine months of AI-native development, with 378 PRDs, specs and ADRs written alongside.',
+      { lead: 'Shipped to real users:', text: 'a national health-screening programme, from readiness review to production in 36 days. 877 participants in two weeks.' },
+      { lead: 'AI personas as the interface:', text: 'reception, booking and ops-desk personas that work by chat, voice and photo.' },
+      { lead: 'AI watch loop:', text: 'AI sessions monitor persona conversations. 62 fixes merged in five days, median 42 minutes.' },
+      { lead: 'AI Ops:', text: 'agents test, fix and ship behind validation gates. 2,026 PRs in 80 days, validation from 40 to 10 minutes.' },
+      { lead: 'Platform:', text: 'v3.0/v3.1, Matrix messaging, org identity and a workflow engine. Redis 10× faster, login from 10–20 s to 1–2 s.' },
+      { lead: 'Measured:', text: 'backend 4× and test suite 11× in nine months, with one or two engineers on the core.' },
     ],
+    moreLink: { href: '#projects', label: 'See the projects ↓' },
     icon: '🎯',
   },
   {
@@ -120,11 +118,25 @@ const ExperienceSection: React.FC = () => {
                 <h3 className="text-xl font-semibold text-primary mb-1">{exp.role}</h3>
                 <p className="text-md font-medium text-muted-foreground mb-1">{exp.company}</p>
                 <p className="text-sm text-accent font-mono mb-3">{exp.duration}</p>
-                <ul className="list-disc list-inside space-y-1 text-muted-foreground text-sm">
+                {exp.summary && <p className="text-foreground mb-3">{exp.summary}</p>}
+                <ul className="list-disc list-outside pl-5 space-y-2 text-muted-foreground text-sm leading-relaxed">
                   {exp.description.map((desc, i) => (
-                    <li key={i}>{desc}</li>
+                    <li key={i}>
+                      {typeof desc === 'string' ? (
+                        desc
+                      ) : (
+                        <>
+                          <strong className="text-foreground font-semibold">{desc.lead}</strong> {desc.text}
+                        </>
+                      )}
+                    </li>
                   ))}
                 </ul>
+                {exp.moreLink && (
+                  <a href={exp.moreLink.href} className="inline-block mt-3 text-sm font-medium text-primary hover:underline">
+                    {exp.moreLink.label}
+                  </a>
+                )}
               </div>
             </div>
           ))}
