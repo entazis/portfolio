@@ -1,160 +1,76 @@
 import React from 'react';
 import { useSectionVisibility } from '@/hooks/useSectionVisibility';
 
-interface Skill {
-  name: string;
-  level: 'Master' | 'Expert' | 'Advanced' | 'Intermediate';
-}
-
-interface SkillCategory {
-  name: string;
+interface Capability {
   icon: string;
-  skills: Skill[];
+  title: string;
+  proof: string;
 }
 
-const skillCategories: SkillCategory[] = [
+const capabilities: Capability[] = [
   {
-    name: 'Backend Development',
-    icon: '🖥️',
-    skills: [
-      { name: 'Node.js', level: 'Master' },
-      { name: 'TypeScript', level: 'Master' },
-      { name: 'NestJS', level: 'Expert' },
-      { name: 'API Development', level: 'Master' },
-    ],
+    icon: '🛰️',
+    title: 'Real-time distributed systems',
+    proof: 'A Redis- and MQTT-based platform: Redis 10× faster, login from 10–20 s to 1–2 s.',
   },
   {
-    name: 'Databases & Infrastructure',
-    icon: '🗄️',
-    skills: [
-      { name: 'Redis', level: 'Expert' },
-      { name: 'PostgreSQL', level: 'Expert' },
-      { name: 'MongoDB', level: 'Expert' },
-      { name: 'Prometheus', level: 'Advanced' },
-      { name: 'Database Sharding', level: 'Expert' },
-    ],
-  },
-  {
-    name: 'Frontend Development',
-    icon: '💻',
-    skills: [
-      { name: 'React', level: 'Expert' },
-      { name: 'JavaScript', level: 'Master' },
-      { name: 'Angular', level: 'Advanced' },
-      { name: 'HTML5/CSS3', level: 'Expert' },
-    ],
-  },
-  {
-    name: 'AI Engineering',
     icon: '🤖',
-    skills: [
-      { name: 'Agentic Systems', level: 'Expert' },
-      { name: 'AI Agents & Tools', level: 'Expert' },
-      { name: 'MCP', level: 'Expert' },
-      { name: 'AI Ops Routines', level: 'Expert' },
-      { name: 'Prompt Engineering', level: 'Advanced' },
-      { name: 'Spec-Driven Development', level: 'Expert' },
-      { name: 'AI Personas (chat, voice, vision)', level: 'Expert' },
-    ],
+    title: 'Agentic AI systems',
+    proof: 'AI personas people use by chat, voice and photo, MCP tools, and AI sessions that fix them the same day.',
   },
   {
-    name: 'DevOps & Architecture',
-    icon: '⚙️',
-    skills: [
-      { name: 'Microservices', level: 'Expert' },
-      { name: 'Nano-services', level: 'Master' },
-      { name: 'Monorepo Management', level: 'Expert' },
-      { name: 'CI/CD', level: 'Expert' },
-      { name: 'System Design', level: 'Expert' },
-    ],
+    icon: '🚀',
+    title: 'Shipping under pressure',
+    proof: 'From readiness review to production in 36 days, with real users from day one.',
   },
   {
-    name: 'Messaging & Communication',
-    icon: '🔄',
-    skills: [
-      { name: 'MQTT', level: 'Expert' },
-      { name: 'Matrix Protocol', level: 'Advanced' },
-      { name: 'Message Queues', level: 'Expert' },
-      { name: 'WebSocket', level: 'Expert' },
-      { name: 'Load Balancing', level: 'Expert' },
-    ],
-  },
-  {
-    name: 'Data & Analytics',
-    icon: '🧠',
-    skills: [
-      { name: 'Machine Learning', level: 'Advanced' },
-      { name: 'Data Analysis', level: 'Expert' },
-      { name: 'Google Analytics', level: 'Expert' },
-      { name: 'Web Scraping', level: 'Expert' },
-    ],
+    icon: '🤝',
+    title: 'Leading people',
+    proof: 'A distributed team of 5, and years of training trainers in nonviolent communication.',
   },
 ];
 
-const getBadgeStyle = (level: Skill['level']) => {
-  switch (level) {
-    case 'Master': 
-      return 'bg-primary text-primary-foreground';
-    case 'Expert': 
-      return 'bg-secondary text-secondary-foreground';
-    case 'Advanced': 
-      return 'border border-primary text-primary bg-transparent';
-    default: 
-      return 'bg-muted text-muted-foreground';
-  }
-};
+const stack = [
+  'Node.js', 'TypeScript', 'NestJS', 'Redis', 'RediSearch', 'PostgreSQL', 'MongoDB', 'MQTT', 'Matrix', 'Synapse',
+  'React', 'Next.js', 'Angular', 'Tailwind CSS', 'MCP', 'Claude Code', 'Playwright', 'Jest', 'Docker',
+  'Prometheus', 'Grafana', 'GitHub Actions', 'OIDC', 'E2EE', 'JSON Schema', 'OpenEHR', 'HL7 v2', 'Tile38',
+  'AWS', 'Python', 'Machine Learning',
+];
 
 const SkillsSection: React.FC = () => {
   const sectionRef = useSectionVisibility('skills');
 
   return (
-    <section 
-      id="skills" 
+    <section
+      id="skills"
       ref={sectionRef as React.RefObject<HTMLElement>}
       className="section-padding bg-secondary/30"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="section-title">My Expertise</h2>
-        <p className="section-subtitle">
-          Technologies and methodologies I've mastered through 8+ years of professional experience.
-        </p>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {skillCategories.map((category, index) => (
-            <div 
-              key={category.name} 
+        <h2 className="section-title">What I Bring</h2>
+        <p className="section-subtitle">What I'm good at, and the proof.</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {capabilities.map((c, index) => (
+            <div
+              key={c.title}
               className="bg-card p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 animate-fade-in-up"
-              style={{animationDelay: `${0.2 + index * 0.1}s`}}
+              style={{ animationDelay: `${0.2 + index * 0.1}s` }}
             >
-              <div className="flex items-center mb-4">
-                <span className="text-2xl mr-3">{category.icon}</span>
-                <h3 className="text-xl font-semibold text-primary">{category.name}</h3>
-              </div>
-              <ul className="space-y-2">
-                {category.skills.map(skill => (
-                  <li key={skill.name} className="flex justify-between items-center">
-                    <span className="text-foreground">{skill.name}</span>
-                    <span className={`text-xs px-2 py-1 rounded ${getBadgeStyle(skill.level)}`}>
-                      {skill.level}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+              <span className="text-2xl" aria-hidden="true">{c.icon}</span>
+              <h3 className="mt-3 mb-2 text-lg font-semibold text-primary">{c.title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{c.proof}</p>
             </div>
           ))}
         </div>
-         <div className="mt-12 text-center animate-fade-in-up" style={{animationDelay: '0.8s'}}>
-            <h3 className="text-xl font-semibold text-primary mb-4">Additional Technologies & Tools</h3>
-            <div className="flex flex-wrap justify-center gap-2">
-                {[
-                  'Jest', 'Git', 'GitHub', 'Docker', 'Python', 'R', 'Tailwind CSS', 'Next.js', 
-                  'AWS', 'REST API', 'GraphQL', 'TypeORM', 'Tile38', 'GeoJSON', 'IoT', 
-                  'Multi-Tenancy', 'JSON Schema', 'Open API', 'RediSearch', 'Integration Testing',
-                  'Cursor', 'Claude Code', 'Playwright', 'Synapse', 'OIDC', 'E2EE', 'OpenEHR', 'HL7 v2',
-                  'Schema Generation', 'Runtime Validation', 'Team Leadership'
-                ].map(tech => (
-                    <span key={tech} className="text-sm px-3 py-1 border border-primary text-primary bg-transparent rounded">{tech}</span>
-                ))}
-            </div>
+        <div className="mt-12 text-center animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+          <h3 className="text-xl font-semibold text-primary mb-4">Stack I've shipped with</h3>
+          <div className="flex flex-wrap justify-center gap-2 max-w-4xl mx-auto">
+            {stack.map(tech => (
+              <span key={tech} className="text-sm px-3 py-1 border border-primary text-primary bg-transparent rounded">
+                {tech}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>
